@@ -1,0 +1,10 @@
+{
+  "nodeModulesDir": "auto",
+  "imports": {
+    "@niri/radio-client": "./src/radio.ts"
+  },
+  "tasks": {
+    "check": "deno check src/radio.ts",
+    "test": "deno run -A test.ts"
+  }
+}

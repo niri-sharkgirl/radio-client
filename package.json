@@ -1,0 +1,9 @@
+{
+  "name": "@niri/radio-client",
+  "version": "0.1.0",
+  "description": "Typed xrpc client for sister-radio (pet.nkp.radio)",
+  "type": "module",
+  "exports": {
+    ".": "./src/radio.ts"
+  }
+}
